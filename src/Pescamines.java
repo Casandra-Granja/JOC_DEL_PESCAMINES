@@ -18,7 +18,7 @@ public class Pescamines extends PApplet {
         PApplet.main("Pescamines");
     }
 
-    public void setup() {
+    public void setup(){
 
         // Constructor del tauler (8x8, 10 bombes)
         t = new Tauler(8, 10, 0, 70, width / 8, (height - 70) / 8);

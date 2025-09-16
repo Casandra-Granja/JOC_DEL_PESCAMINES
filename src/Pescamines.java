@@ -6,7 +6,7 @@ public class Pescamines extends PApplet {
     // Tauler de joc del pescamines
     Tauler t;
 
-    // Estats del jo
+    // Estats del joc
     boolean gameOver, winner;
 
 
